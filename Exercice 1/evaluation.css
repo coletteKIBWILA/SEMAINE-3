@@ -1,0 +1,20 @@
+body {
+        background-color: lightblue;
+}
+
+.highlight {
+        color: blue;
+}
+
+ul li {
+        color: :blueviolet;
+}
+
+.special {
+        border: 2px solid gray;
+        background-color: lightgray;
+}
+
+#premier li:first-child {
+        background-color: yellow;
+}

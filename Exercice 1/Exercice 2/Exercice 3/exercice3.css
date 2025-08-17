@@ -1,0 +1,23 @@
+body{
+    background-color: lightblue;
+}
+
+p:first-child{
+    font-style: italic;
+}
+
+#second-paragraph {
+    font-weight: bold;
+}
+
+.item-highlight{
+    color: blue;
+}
+
+[class^="a"] {
+       background-color: yellow;
+}
+
+[class$ ="date"] {
+    background-color :green;
+}
